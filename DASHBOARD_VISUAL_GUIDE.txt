@@ -1,0 +1,164 @@
+╔══════════════════════════════════════════════════════════════════════════════════════╗
+║                        🤖 AI TRADING BOT DASHBOARD - VISUAL GUIDE                    ║
+╚══════════════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────────────┐
+│                                    HEADER PANEL                                      │
+├──────────────────────────────────────────────────────────────────────────────────────┤
+│  🤖 AI Trading Bot              Balance: $2,240.00                Control Panel      │
+│  Deep Learning Scalper          +$240 (+12.0%)                    ┌─────────────┐   │
+│                                                                    │ Capital: 2000│   │
+│                                                                    │ 🚀 INICIAR  │   │
+│                                                                    └─────────────┘   │
+└──────────────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────┬────────────────────────────────────────┬─────────────────────┐
+│   SIDEBAR (LEFT)    │      MAIN CHART (CENTER)              │  AI TERMINAL (RIGHT)│
+├─────────────────────┼────────────────────────────────────────┼─────────────────────┤
+│ 📊 Pares Monitor.   │  📈 BTC/USDT Candlestick             │ 🧠 El Cerebro       │
+│ Total: 20 pares     │  ┌─────────────────────────────────┐  │ ┌─────────────────┐ │
+│                     │  │        $95,500 ▲                │  │ │[14:32:45] [BTC] │ │
+│ 🟢 BTC/USDT        │  │         ┃██▌                    │  │ │Absorción bullish│ │
+│ 🟢 ETH/USDT        │  │      ┃██▌ ▀                    │  │ │detectada        │ │
+│ ⚪ ARB/USDT        │  │   ┃██▌                         │  │ │                 │ │
+│ ⚪ FLOKI/USDT      │  │ $94,000 ──────────────────────  │  │ │[14:32:47] [ARB] │ │
+│ 🟢 SOL/USDT        │  │   10:00  11:00  12:00  13:00    │  │ │Fuerza strong en │ │
+│ ⚪ MATIC/USDT      │  │                                 │  │ │momentum         │ │
+│ ⚪ DOGE/USDT       │  │  📍 LONG @94,532 (OPEN)        │  │ │                 │ │
+│ ⚪ SHIB/USDT       │  │  📍 SHORT @1.234 (CLOSE)       │  │ │[14:33:02][FLOKI]│ │
+│ ⚪ AVAX/USDT       │  └─────────────────────────────────┘  │ │Detectando       │ │
+│ ⚪ LINK/USDT       │                                       │ │ballena...       │ │
+│ ⚪ UNI/USDT        │                                       │ │movimiento gordo │ │
+│ ⚪ ATOM/USDT       │                                       │ │                 │ │
+│ ⚪ DOT/USDT        │                                       │ │[14:33:15] [BTC] │ │
+│ ⚪ ADA/USDT        │                                       │ │Llegando al 90%  │ │
+│ ⚪ XRP/USDT        │                                       │ │probabilidad de  │ │
+│ ⚪ BNB/USDT        │                                       │ │reversión        │ │
+│ ⚪ ALGO/USDT       │                                       │ │                 │ │
+│ ⚪ FTM/USDT        │                                       │ │[14:33:20][FLOKI]│ │
+│ ⚪ NEAR/USDT       │                                       │ │Riesgo alto,     │ │
+│ ⚪ APT/USDT        │                                       │ │cerrando posición│ │
+│                     │                                       │ │para Take Profit │ │
+│ ─────────────────── │                                       │ └─────────────────┘ │
+│ ⚙️ Configuración   │                                       │                     │
+│ Timeframe: 1h      │                                       │                     │
+│ Risk/Trade: 2%     │                                       │                     │
+│ Max Positions: 3   │                                       │                     │
+└─────────────────────┴────────────────────────────────────────┴─────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────────────┐
+│                                QUICK METRICS BAR                                     │
+├──────────────────────────────────────────────────────────────────────────────────────┤
+│   Total Trades    │    Win Rate     │  Posiciones Activas  │  PNL Total   │ Max DD  │
+│       142         │     68.3%       │          3           │   +$87.50    │ -$250   │
+└──────────────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────────────┐
+│                             📋 TABLA DE POSICIONES ACTIVAS                           │
+├──────┬───────┬──────────┬──────────┬───────────┬────────────────┬─────────┬──────────┤
+│  Par │ Tipo  │ Entrada  │  Actual  │  Cantidad │      PNL       │ Estado  │  Tiempo  │
+├──────┼───────┼──────────┼──────────┼───────────┼────────────────┼─────────┼──────────┤
+│ BTC  │ LONG  │ $94,532  │ $94,780  │  0.0211   │  🟢 $+5.23    │  OPEN   │ 14:33:15 │
+│ ARB  │ SHORT │ $1.234   │ $1.220   │  40.500   │  🟢 $+0.57    │  OPEN   │ 14:35:22 │
+│ SOL  │ LONG  │ $98.45   │ $99.12   │  1.0156   │  🟢 $+0.68    │  OPEN   │ 14:38:41 │
+└──────┴───────┴──────────┴──────────┴───────────┴────────────────┴─────────┴──────────┘
+
+
+════════════════════════════════════════════════════════════════════════════════════════
+
+                           🎨 CÓDIGO DE COLORES Y SIMBOLOGÍA
+
+  ESTADO DE PARES:
+  🟢 Verde    → Posición activa en este par
+  ⚪ Blanco   → Par monitoreado, sin posición
+
+  PNL (PROFIT & LOSS):
+  🟢 Verde    → Ganancia positiva ($+XX.XX)
+  🔴 Rojo     → Pérdida ($-XX.XX)
+
+  TERMINAL DE IA:
+  🟢 Verde    → Señales alcistas (bullish)
+  🔴 Rojo     → Señales bajistas (bearish)
+  🟡 Amarillo → Advertencias / Precaución
+
+  TIPO DE POSICIÓN:
+  LONG        → Compra (apuesta a que sube)
+  SHORT       → Venta (apuesta a que baja)
+  HOLD        → Sin acción
+
+════════════════════════════════════════════════════════════════════════════════════════
+
+                              📊 FLUJO DE INTERACCIÓN
+
+  1️⃣  Usuario ingresa capital inicial (ej: $2000)
+       ↓
+  2️⃣  Presiona botón "🚀 INICIAR TRADING"
+       ↓
+  3️⃣  Bot comienza a monitorear 20 pares de criptomonedas
+       ↓
+  4️⃣  Terminal de IA muestra análisis en tiempo real:
+      - "Absorción bullish detectada"
+      - "Fatiga del momentum"
+      - "Detectando ballena... movimiento gordo"
+       ↓
+  5️⃣  Cuando detecta oportunidad → Abre posición (LONG o SHORT)
+       ↓
+  6️⃣  Posición aparece en tabla con PNL actualizado cada 2 segundos
+       ↓
+  7️⃣  Si detecta reversión o fatiga → Cierra posición automáticamente
+       ↓
+  8️⃣  Log en terminal: "Cerrando [PAR] por reversión probable"
+       ↓
+  9️⃣  Balance total se actualiza
+       ↓
+  🔟  Usuario puede detener bot con "⏸️ DETENER"
+
+════════════════════════════════════════════════════════════════════════════════════════
+
+                           🧠 MENSAJES TÍPICOS DEL TERMINAL DE IA
+
+  SEÑALES ALCISTAS (BULLISH):
+  • "Absorción bullish detectada"
+  • "Fuerza strong en momentum"
+  • "Volumen institucional detectado"
+  • "Patrón de absorción en zona de soporte"
+  • "Liquidez acumulada bajo precio actual"
+
+  SEÑALES BAJISTAS (BEARISH):
+  • "Fatiga del momentum detectada"
+  • "Divergencia RSI negativa - precaución"
+  • "Resistencia fuerte en precio clave"
+
+  ADVERTENCIAS:
+  • "Detectando ballena... movimiento gordo"
+  • "Llegando al 90% de probabilidad de reversión"
+  • "Riesgo alto, cerrando posición para Take Profit"
+  • "Funding rate analysis: [Análisis]"
+
+════════════════════════════════════════════════════════════════════════════════════════
+
+                              🚀 COMANDOS DE INICIO RÁPIDO
+
+  Dashboard Demo (Simulación):
+  $ streamlit run dashboard.py
+
+  Dashboard Integrado (Modelo Real):
+  $ streamlit run dashboard_integrated.py
+
+  Script de Inicio Automático:
+  $ ./start_dashboard.sh
+
+════════════════════════════════════════════════════════════════════════════════════════
+
+                               📱 CARACTERÍSTICAS TÉCNICAS
+
+  • Framework: Streamlit 1.29.0
+  • Gráficos: Plotly (interactivos, con zoom)
+  • Actualización: Auto-refresh cada 2 segundos
+  • Theme: Dark Mode (#0f111a background)
+  • Fuentes: JetBrains Mono (monospace para datos)
+  • API: Binance WebSocket + REST API
+  • Modelo: PyTorch CNN+GRU
+  • Datos: 33 indicadores técnicos por vela
+
+════════════════════════════════════════════════════════════════════════════════════════

@@ -24,8 +24,11 @@ A deep learning–powered crypto trading bot using a hybrid 3D CNN + GRU model t
 - 🔗 **Binance Integration**  
   Fetches real-time market data (default: BTC/USDT) with easy support for other pairs
 
-- 📦 **Modular Codebase**  
+- 📦 **Modular Codebase**
   Designed for clarity and experimentation — each stage is separated and reusable
+
+- 🖥️ **Professional Dashboard**
+  Real-time web interface with dark theme, candlestick charts, AI reasoning logs, and live position tracking
 
 ---
 
@@ -60,7 +63,53 @@ The pipeline consists of five core Python scripts, each responsible for a key st
 
 ---
 
+## 📊 Dashboard Interface
+
+This project includes two professional dashboards for monitoring and controlling the trading bot:
+
+### 1. **Dashboard Demo** (`dashboard.py`)
+- Interactive web interface with dark theme
+- Simulated trading for testing and demonstration
+- Real-time candlestick charts with Plotly
+- AI reasoning terminal with color-coded logs
+- Live positions table with P&L tracking
+- Monitors 20+ cryptocurrency pairs
+
+**Launch:**
+```bash
+streamlit run dashboard.py
+```
+
+### 2. **Dashboard Integrated** (`dashboard_integrated.py`)
+- Connected to trained CNN+GRU model
+- Real predictions from the neural network
+- Live data from Binance API
+- Technical indicators visualization
+- Probability distribution charts
+- Prediction history tracking
+
+**Launch:**
+```bash
+streamlit run dashboard_integrated.py
+```
+
+**Quick Start Script:**
+```bash
+./start_dashboard.sh
+```
+
+📖 **Full Dashboard Documentation:** See [README_DASHBOARD.md](README_DASHBOARD.md)
+
+---
+
 ## Install Dependencies
 **Install all required libraries with:**
-`pip install requests websocket-client pandas numpy ta torch scikit-learn python-binance python-dotenv`
+```bash
+pip install -r requirements.txt
+```
+
+Or manually:
+```bash
+pip install requests websocket-client pandas numpy ta torch scikit-learn python-binance python-dotenv streamlit plotly
+```
 
